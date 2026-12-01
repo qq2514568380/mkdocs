@@ -40,6 +40,10 @@ layout.
 
 **default**: `null`
 
+If you publish the generated sitemap for search engine discovery, set
+`site_url` to the site's public URL. When this setting is omitted, MkDocs
+cannot include absolute page URLs in the sitemap.
+
 ### repo_url
 
 When set, provides a link to your repository (GitHub, Bitbucket, GitLab, ...)
